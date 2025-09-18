@@ -1,0 +1,145 @@
+.ali {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.mai {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.mouse {
+    color: #fff;
+    margin-right: 20px;
+}
+
+.cat {
+    font-family: cursive;
+    font-size: 35px;
+    font-weight: 500;
+    color: rgb(240, 180, 102);
+}
+
+.sara {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.dog {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.hero {
+    background-color: #3b2f2f;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-text h5.cat {
+    font-size: 35px;
+    color: #ffb347;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.hero-text h1 {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: background 0.3s ease;
+}
+
+.order-btn {
+    background-color: #ffb347;
+    color: #3b2f2f;
+}
+
+.order-btn:hover {
+    background-color: #ff9800;
+}
+
+.contact-btn {
+    border: 2px solid white;
+    color: white;
+}
+
+.contact-btn:hover {
+    background-color: white;
+    color: #3b2f2f;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+}
+
+.font {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.door {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.table {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+
+.key li {
+    width: 10px;
+    height: 10px;
+}
+
+.pen {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #c27706;
+}
